@@ -51,7 +51,7 @@
 [![Zod](https://img.shields.io/badge/zod-000000?style=for-the-badge&logo=zod&logoColor=white)]()
 [![Winston](https://img.shields.io/badge/winston-000000?style=for-the-badge&logo=winston&logoColor=white)]()
 [![Jest](https://img.shields.io/badge/jest-000000?style=for-the-badge&logo=jest&logoColor=white)]()
-[![Supertest](https://img.shields.io/badge/supertest-000000?style=for-the-badge&logo=supertest&logoColor=white)]()
+
 
 <h3> Bancos de dados </h3>
 
