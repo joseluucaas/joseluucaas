@@ -1,12 +1,10 @@
 <p align="center">
   <img
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=rect&height=185&color=0:07080A,46:181A1E,100:34383F&text=JoséLucas&fontColor=F5F6F7&fontSize=40&fontAlign=50&fontAlignY=39&desc=Desenvolvedor%20Front-end%20%7C%20Desenvolvedor%20Back-end%20%7C%20Desenvolvedor%20Full-stack&descAlignY=66&descSize=14&descColor=B7BBC2"
+    src="https://capsule-render.vercel.app/api?type=rect&height=185&color=0:07080A,46:181A1E,100:34383F&text=Jos%C3%A9%20Lucas&fontColor=F5F6F7&fontSize=40&fontAlign=50&fontAlignY=36&desc=Projetar%20%20%20%7C%20%20%20Desenvolver%20%20%20%7C%20%20%20Evoluir&descAlignY=68&descSize=22&descColor=B7BBC2"
     alt="José Lucas"
   />
 </p>
-
-<hr>
 
 <h2> 🧠 Sobre mim </h2>
 
