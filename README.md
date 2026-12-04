@@ -94,5 +94,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=50&color=0:34383F,50:181A1E,100:07080A&section=footer" alt="Footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:34383F,50:181A1E,100:07080A&section=footer" alt="Footer" />
 </p>
